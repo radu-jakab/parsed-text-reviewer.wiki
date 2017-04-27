@@ -1,7 +1,7 @@
 # Deployment notes
 
-* jdk8 installed
-* maven 3.x installed
+* jdk8 installed (run java -version)
+* maven 3.x installed (run mvn -version)
 * goto project home - cd parsed-text-reviewer/
 * verify configs at /parsed-text-reviewer/src/main/resources/application.properties:
   * server.port=80
