@@ -1,0 +1,1 @@
+![](http://code4.ro/wp-content/themes/code4/dist/images/brand-logotype.png)
